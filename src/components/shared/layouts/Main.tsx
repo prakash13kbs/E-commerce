@@ -2,7 +2,7 @@ import React from "react";
 import Header from "../header/Header";
 import Footer from "../Footer";
 
-const Main = ({ children }) => {
+const Main = ({ children }: any) => {
   return (
     <>
       <Header />

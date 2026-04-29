@@ -11,7 +11,17 @@ const Footer = () => {
   const router = useRouter();
   const year = new Date().getFullYear();
 
-  const sitemaps = [
+  type PathItem = {
+    name: string;
+    path: string;
+  };
+
+  type SiteMap = {
+    name: string;
+    paths: PathItem[];
+  };
+
+  const sitemaps: SiteMap[] = [
     {
       name: "Features",
       paths: [

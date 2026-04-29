@@ -6,11 +6,10 @@ import Card from "../shared/Card";
 import ProductCard from "../shared/skeletonLoading/ProductCard";
 
 const NewArrivals = () => {
-  const productsData = [];
+  const productsData: any = [];
 
   const products = productsData?.data || [];
 
-  // console.log(123132, process.env);
   return (
     <Container>
       <section className="flex flex-col gap-y-10">
@@ -26,7 +25,7 @@ const NewArrivals = () => {
             </>
           ) : (
             <>
-              {products?.slice(0, 4)?.map((product, index) => (
+              {products?.slice(0, 4)?.map((product: any, index: any) => (
                 <Card key={index} index={index} product={product} />
               ))}
             </>

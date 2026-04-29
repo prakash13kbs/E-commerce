@@ -3,7 +3,7 @@ import Container from "../shared/Container";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 
-const Banner3 = ({ className }) => {
+const Banner3 = ({ className }: any) => {
   const router = useRouter();
 
   return (

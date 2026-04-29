@@ -3,7 +3,14 @@ import React from "react";
 import Container from "../shared/Container";
 
 const Steps = () => {
-  const steps = [
+  type Step = {
+    badge: React.ReactNode;
+    title: string;
+    description: string;
+    thumbnail: string;
+  };
+
+  const steps: Step[] = [
     {
       badge: (
         <span className="inline-flex px-2.5 py-1 rounded-secondary text-xs text-red-800 bg-red-100 relative">

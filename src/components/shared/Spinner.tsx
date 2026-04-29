@@ -1,6 +1,6 @@
 import React from "react";
 
-const Spinner = ({ className, ...props }) => {
+const Spinner = ({ className, ...props }: any) => {
   return (
     <svg
       {...props}

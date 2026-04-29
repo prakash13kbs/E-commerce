@@ -3,7 +3,7 @@ import Container from "../shared/Container";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 
-const Banner2 = ({ className }) => {
+const Banner2 = ({ className }: any) => {
   const router = useRouter();
 
   return (
@@ -29,8 +29,10 @@ const Banner2 = ({ className }) => {
                 Fashion is a form of self-expression and autonomy at a
                 particular period and place.
               </p>
-              <button className="px-8 py-4 border border-black rounded-secondary bg-black hover:bg-black/90 text-white transition-colors drop-shadow w-fit mt-4"
-                onClick={() => router.push("/")}>
+              <button
+                className="px-8 py-4 border border-black rounded-secondary bg-black hover:bg-black/90 text-white transition-colors drop-shadow w-fit mt-4"
+                onClick={() => router.push("/")}
+              >
                 Discover More
               </button>
             </div>

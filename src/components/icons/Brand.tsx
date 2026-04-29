@@ -1,6 +1,6 @@
 import React from "react";
 
-const Brand = ({ className, ...props }) => {
+const Brand = ({ className, ...props }: any) => {
   return (
     <svg
       {...props}

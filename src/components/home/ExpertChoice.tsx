@@ -6,10 +6,10 @@ import Image from "next/image";
 import { AiFillStar } from "react-icons/ai";
 import { useRouter } from "next/navigation";
 
-const ExpertChoice = ({ className }) => {
+const ExpertChoice = ({ className }: any) => {
   const router = useRouter();
 
-  const products = [];
+  const products: any = [];
 
   return (
     <Container className={className ? className : ""}>
@@ -23,7 +23,7 @@ const ExpertChoice = ({ className }) => {
             <></>
           ) : (
             <>
-              {products?.slice(-8)?.map((product, index) => (
+              {products?.slice(-8)?.map((product: any, index: any) => (
                 <div
                   key={index}
                   className="flex flex-col gap-y-4 border p-4 rounded-primary hover:border-black transition-colors cursor-pointer"
@@ -36,7 +36,7 @@ const ExpertChoice = ({ className }) => {
                   }
                 >
                   <div className="grid grid-cols-12 grid-rows-6 gap-2 h-[200px]">
-                    {product.gallery.map((thumbnail, idx) => (
+                    {product.gallery.map((thumbnail: any, idx: any) => (
                       <Image
                         key={idx}
                         // src={`${process.env.NEXT_PUBLIC_NODE_URL}/${thumbnail?.url}`}
@@ -97,7 +97,7 @@ const ExpertChoice = ({ className }) => {
   );
 };
 
-function Badge({ props, children, className }) {
+function Badge({ props, children, className }: any) {
   return (
     <span
       className={

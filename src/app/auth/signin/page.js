@@ -27,6 +27,7 @@ const Signin = () => {
 
   useEffect(() => {
     if (data) {
+      router.push("/");
       dispatch(loginuser(data?.accessToken));
       toast.success(data?.description);
     }

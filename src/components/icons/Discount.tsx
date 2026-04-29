@@ -1,6 +1,6 @@
 import React from "react";
 
-const Discount = ({ className, ...props }) => {
+const Discount = ({ className, ...props }: any) => {
   return (
     <svg
       {...props}
